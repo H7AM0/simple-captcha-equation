@@ -5,11 +5,11 @@
     <br>
     <b>Hamo • حـمــو</b>
     <br>
-    <a href="https://www.instagram.com/4.4cq/">
+    <a href="https://www.instagram.com/by_7amo/">
         Instagram
     </a>
      • 
-    <a href="https://t.me/hamo_back">
+    <a href="https://t.me/api_3">
         Telegram
     </a>
 </p>
@@ -64,5 +64,5 @@ causing malicious or damaging attacks.
 
 # Contact to coder
 
-## * [Instagram](https://www.instagram.com/4.4cq/)
-## * [Telegram](https://t.me/hamo_back)
+## * [Instagram](https://www.instagram.com/by_7amo/)
+## * [Telegram](https://t.me/api_3)
